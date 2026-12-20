@@ -3,6 +3,8 @@
 
 ![nomades logo](https://nomades.ch/wp-content/themes/nomades_23/assets/imgs/logo-nomades.png)
 
+This project is developed as part of a two-month Python software engineering course leading to the Codebase certification.
+
 ## PPL_2026_0103
 # DATA PRODUCT REFINED MANAGEMENT
 # DPRM PROJECT 
